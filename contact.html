@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order & Contact | Kettle &amp; Crumb</title>
+<meta name="description" content="Place a pickup order or find our opening hours and address.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="index.html">Kettle &amp; Crumb</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">&#9776;</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Order &amp; Contact</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="wrap"><h1>Order for pickup</h1><p class="lead">Choose your items, pick a time, and we'll have it ready. Pickup only, 8:00 am to 7:30 pm.</p>
+<div class="split"><form id="order" novalidate>
+<div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required><p class="err" id="name-err" role="alert"></p></div>
+<div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit number" required><p class="err" id="phone-err" role="alert"></p></div>
+<div class="field"><label for="time">Pickup time</label><input id="time" name="time" type="time" min="08:00" max="19:30" required><p class="err" id="time-err" role="alert"></p></div>
+<fieldset><legend>Items (quantity)</legend><div class="qty"><label for="q1">Filter Coffee <span class="small">&#8377;50</span></label><input id="q1" name="q1" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Filter Coffee" data-price="50"></div><div class="qty"><label for="q2">Cappuccino <span class="small">&#8377;140</span></label><input id="q2" name="q2" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Cappuccino" data-price="140"></div><div class="qty"><label for="q3">Cold Brew <span class="small">&#8377;160</span></label><input id="q3" name="q3" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Cold Brew" data-price="160"></div><div class="qty"><label for="q4">Masala Chai <span class="small">&#8377;70</span></label><input id="q4" name="q4" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Masala Chai" data-price="70"></div><div class="qty"><label for="q5">Veg Grilled Sandwich <span class="small">&#8377;150</span></label><input id="q5" name="q5" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Veg Grilled Sandwich" data-price="150"></div><div class="qty"><label for="q6">Paneer Wrap <span class="small">&#8377;100</span></label><input id="q6" name="q6" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Paneer Wrap" data-price="100"></div><div class="qty"><label for="q7">Masala Omelette Toast <span class="small">&#8377;130</span></label><input id="q7" name="q7" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Masala Omelette Toast" data-price="130"></div><div class="qty"><label for="q8">Baked Mac &amp; Cheese <span class="small">&#8377;190</span></label><input id="q8" name="q8" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Baked Mac & Cheese" data-price="190"></div><div class="qty"><label for="q9">Chocolate Brownie <span class="small">&#8377;120</span></label><input id="q9" name="q9" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Chocolate Brownie" data-price="120"></div><div class="qty"><label for="q10">Cheesecake Slice <span class="small">&#8377;170</span></label><input id="q10" name="q10" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Cheesecake Slice" data-price="170"></div><div class="qty"><label for="q11">Banana Bread <span class="small">&#8377;110</span></label><input id="q11" name="q11" type="number" min="0" max="10" value="0" inputmode="numeric" data-name="Banana Bread" data-price="110"></div><p class="err" id="items-err" role="alert"></p></fieldset>
+<div class="field"><label for="notes">Allergies or notes</label><textarea id="notes" name="notes" rows="3"></textarea></div>
+<button class="btn" type="submit">Review my order</button></form>
+<aside><div class="card" id="summary" aria-live="polite"><h2>Your order</h2><p>Nothing here yet. Fill in the form and choose "Review my order".</p></div>
+<div class="card"><h2>Find us</h2><p>P.O. Bidholi, Via Prem Nagar, Dehradun, Uttarakhand – 248007, India</p><p>Phone: +91 6969696969</p><p>Every day, 8:00 am &ndash; 8:00 pm</p></div></aside></div></section>
+</main>
+<footer class="site-footer"><div class="wrap cols">
+<div><strong>Kettle &amp; Crumb</strong><p>P.O. Bidholi, Via Prem Nagar, Dehradun, Uttarakhand – 248007, India</p><p>Phone: +91 6969696969</p></div>
+<div><strong>Opening hours</strong><p>Every day, 8:00 am &ndash; 8:00 pm</p><p class="small">Sample details: owner to confirm.</p></div>
+<div><strong>Explore</strong><p><a href="menu.html">Menu</a> &middot; <a href="about.html">About</a> &middot; <a href="contact.html">Order</a></p></div>
+</div><p class="wrap small credit">Prototype website for coursework. Built with AI assistance and reviewed by a human.</p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
